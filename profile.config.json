@@ -1,0 +1,16 @@
+{
+  "username": "tanishq1101",
+  "portfolio": "https://www.tanishqsinha.in",
+  "dataUrl": "https://www.tanishqsinha.in/api/portfolio",
+  "pinned": ["way2jee-1795631301193", "aletheia", "prahari", "expirex"],
+  "typing": [
+    "I build LLM apps people can actually use.",
+    "RAG · AI agents · full-stack web",
+    "Next.js · FastAPI · Python · TypeScript"
+  ],
+  "contributionTheme": "profile-night-rainbow.svg",
+  "extraLinks": {
+    "leetcode": "https://leetcode.com/98piyspcdx",
+    "instagram": "https://instagram.com/tanishq_2202"
+  }
+}
