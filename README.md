@@ -3,10 +3,10 @@
 
 <a href="https://www.tanishqsinha.in"><img src="assets/hero.svg" width="100%" alt="Tanishq Kumar Sinha — AI &amp; Full-Stack Developer. B.Tech, Computer Science (AI &amp; ML) · VIT-AP University. Open to internships"/></a>
 
-<a href="https://www.tanishqsinha.in/tanishq_resume.pdf"><img src="assets/btn-resume.svg" height="56" alt="Download résumé (PDF)"/></a>&nbsp;
-<a href="https://www.tanishqsinha.in"><img src="assets/btn-portfolio.svg" height="56" alt="Visit portfolio"/></a>&nbsp;
-<a href="https://linkedin.com/in/tanishq-kumar-sinha"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:tks2005homes@gmail.com"><img src="assets/btn-email.svg" height="56" alt="Email me"/></a>
+<a href="https://www.tanishqsinha.in/tanishq_resume.pdf"><img src="assets/btn-resume.svg" height="52" alt="Resume (PDF)"/></a>&nbsp;
+<a href="https://www.tanishqsinha.in"><img src="assets/btn-portfolio.svg" height="52" alt="Visit portfolio"/></a>&nbsp;
+<a href="https://linkedin.com/in/tanishq-kumar-sinha"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:tks2005homes@gmail.com"><img src="assets/btn-email.svg" height="52" alt="Email"/></a>
 
 <br/>
 
@@ -26,24 +26,24 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 <tr>
 <td width="50%" valign="top">
 <a href="https://way2jee.in/"><img src="assets/projects/way2jee-1795631301193.svg" width="100%" alt="Way2JEE — JEE Main 2027 test series with timed mocks, chapter tests and worked solutions."/></a>
-<p align="center"><a href="https://way2jee.in/"><b>Live demo ↗</b></a></p>
+<p align="center"><a href="https://way2jee.in/">Live demo</a></p>
 <details><summary><b>How it's built</b></summary><ul><li><b>Architecture:</b> The Next.js application runs on Cloudflare Workers through OpenNext. It uses Prisma with Neon Postgres for candidate accounts and saved test attempts. KaTeX renders equations in questions and worked solutions.</li><li><b>Hard part:</b> Keeping a timed exam consistent across refreshes and subject changes. The timer keeps running if a student leaves or refreshes, and saved answers submit when time expires. The interface also distinguishes saved answers from changes still in progress.</li><li><b>Stack:</b> Next.js, TypeScript, React, Tailwind CSS, Prisma, Neon Postgres, Cloudflare Workers, KaTeX</li></ul></details>
 </td>
 <td width="50%" valign="top">
 <a href="https://aletheia-rag.vercel.app"><img src="assets/projects/aletheia.svg" width="100%" alt="Aletheia — Answers across papers with citations you can follow."/></a>
-<p align="center"><a href="https://aletheia-rag.vercel.app"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/tanishq1101/Aletheia-app">Source</a></p>
+<p align="center"><a href="https://aletheia-rag.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/tanishq1101/Aletheia-app">Source</a></p>
 <details><summary><b>How it's built</b></summary><ul><li><b>Architecture:</b> Local document extraction → embeddings → retrieval → cross-encoder reranking → hosted generation → citation validation.</li><li><b>Key decision:</b> Local retrieval reduces indexing calls to hosted providers. Final answer generation still uses a hosted model.</li><li><b>Hard part:</b> Checking generated citation IDs against retrieved passages, while handling structured document extraction.</li><li><b>Stack:</b> Next.js, FastAPI, ONNX, Clerk, pgvector</li></ul></details>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://sih2026-prahari.vercel.app"><img src="assets/projects/prahari.svg" width="100%" alt="PRAHARI — Follow a delivery claim from evidence to review."/></a>
-<p align="center"><a href="https://sih2026-prahari.vercel.app"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/tanishq1101/sih-prahari">Source</a></p>
+<p align="center"><a href="https://sih2026-prahari.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/tanishq1101/sih-prahari">Source</a></p>
 <details><summary><b>How it's built</b></summary><ul><li><b>Architecture:</b> Submission → deterministic domain rules → advisory agents → reviewer verification → authority approval → audit record.</li><li><b>Key decision:</b> Deterministic rules and role checks control workflow; AI findings are advisory.</li><li><b>Hard part:</b> Keeping submission, verification, and approval attributable to different roles.</li><li><b>Stack:</b> Next.js, FastAPI, Python, OpenAI Agents SDK</li></ul></details>
 </td>
 <td width="50%" valign="top">
 <a href="https://expire-x.tanishqsinha.in"><img src="assets/projects/expirex.svg" width="100%" alt="ExpireX — Track expiry dates with OCR-assisted entry."/></a>
-<p align="center"><a href="https://expire-x.tanishqsinha.in"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/tanishq1101/ExpireX">Source</a></p>
+<p align="center"><a href="https://expire-x.tanishqsinha.in">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/tanishq1101/ExpireX">Source</a></p>
 <details><summary><b>How it's built</b></summary><ul><li><b>Architecture:</b> Label image → extraction endpoint → user confirmation → Supabase item record → scheduled reminder function.</li><li><b>Key decision:</b> OCR only extracts candidates; the user confirms them before saving. Reminder delivery is recorded after a confirmed send.</li><li><b>Hard part:</b> Keeping OCR output separate from saved records and avoiding duplicate reminders.</li><li><b>Stack:</b> Next.js, Supabase, Clerk, Gemini, Resend</li></ul></details>
 </td>
 </tr>
@@ -53,14 +53,14 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 
 <img src="assets/stack.svg" width="100%" alt="AI &amp; Machine Learning: LangChain, RAG Systems, LLM Integration, Core ML Fundamentals. Web Development: React.js &amp; Next.js, HTML5 &amp; CSS3, Tailwind CSS, Node.js &amp; Express.js. Programming Languages: Python, JavaScript, TypeScript, Java, C / C++. Data &amp; Infrastructure: MongoDB &amp; Supabase, PostgreSQL, Prisma ORM, Git"/>
 
-<img src="assets/h-universe.svg" width="100%" alt="04 — Contribution universe"/>
+<img src="assets/h-universe.svg" width="100%" alt="04 — Contributions"/>
 
-<p align="center"><img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar for tanishq1101"/></p>
+<p align="center"><img src="profile-3d-contrib/profile-portfolio.svg" width="100%" alt="3D contribution calendar for tanishq1101"/></p>
 
-<img src="assets/h-more.svg" width="100%" alt="05 — Dig deeper"/>
+<img src="assets/h-more.svg" width="100%" alt="05 — More"/>
 
 <details>
-<summary><b>🚀 More projects (9)</b> — every one has a demo or source you can open</summary>
+<summary><b>More projects (9)</b></summary>
 <br/>
 
 | Project | What it does | Built with | Links |
@@ -78,7 +78,7 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 </details>
 
 <details>
-<summary><b>🏅 Certifications (30)</b></summary>
+<summary><b>Certifications (30)</b></summary>
 <br/>
 
 - **[Generative AI Software Engineering](https://www.coursera.org/account/accomplishments/specialization/U56TJPIKRLDZ)** — Vanderbilt University, 2026
@@ -119,7 +119,7 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 </details>
 
 <details>
-<summary><b>🧭 Journey</b></summary>
+<summary><b>Education &amp; experience</b></summary>
 <br/>
 
 - **B.Tech, Computer Science (AI & ML)** · VIT-AP University · _2024 – Present_  

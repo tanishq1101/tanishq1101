@@ -3,10 +3,10 @@
 
 <a href="{{PORTFOLIO_URL}}"><img src="assets/hero.svg" width="100%" alt="{{HERO_ALT}}"/></a>
 
-<a href="{{RESUME_URL}}"><img src="assets/btn-resume.svg" height="56" alt="Download résumé (PDF)"/></a>&nbsp;
-<a href="{{PORTFOLIO_URL}}"><img src="assets/btn-portfolio.svg" height="56" alt="Visit portfolio"/></a>&nbsp;
-<a href="{{LINKEDIN_URL}}"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:{{EMAIL}}"><img src="assets/btn-email.svg" height="56" alt="Email me"/></a>
+<a href="{{RESUME_URL}}"><img src="assets/btn-resume.svg" height="52" alt="Resume (PDF)"/></a>&nbsp;
+<a href="{{PORTFOLIO_URL}}"><img src="assets/btn-portfolio.svg" height="52" alt="Visit portfolio"/></a>&nbsp;
+<a href="{{LINKEDIN_URL}}"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:{{EMAIL}}"><img src="assets/btn-email.svg" height="52" alt="Email"/></a>
 
 <br/>
 
@@ -28,11 +28,11 @@
 
 <img src="assets/stack.svg" width="100%" alt="{{STACK_ALT}}"/>
 
-<img src="assets/h-universe.svg" width="100%" alt="04 — Contribution universe"/>
+<img src="assets/h-universe.svg" width="100%" alt="04 — Contributions"/>
 
 <p align="center"><img src="profile-3d-contrib/{{CONTRIB_FILE}}" width="100%" alt="3D contribution calendar for {{USERNAME}}"/></p>
 
-<img src="assets/h-more.svg" width="100%" alt="05 — Dig deeper"/>
+<img src="assets/h-more.svg" width="100%" alt="05 — More"/>
 
 {{MORE_PROJECTS}}
 

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="66" viewBox="0 0 1200 66" role="img" aria-label="By the numbers"><title>By the numbers</title>
-<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
-</defs>
-<rect x="0.5" y="4.5" width="1199" height="57" rx="14" fill="#060918" stroke="#22d3ee" stroke-opacity="0.18"/>
-<text x="22" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" fill="#22d3ee" filter="url(#g)">01</text>
-<text x="56" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#475569">//</text>
-<text x="92" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="28" font-weight="800" fill="#e2e8f0">By the numbers</text>
-<rect x="383.36" y="34" width="792.64" height="2" fill="url(#ln)"/>
-<circle cx="383.36" cy="35" r="3.5" fill="#22d3ee" filter="url(#g)"><animate attributeName="cx" values="383.36;1140;383.36" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.2;1" dur="6s" repeatCount="indefinite"/></circle></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="By the numbers"><title>By the numbers</title><g>
+<rect x="1" y="1" width="1198" height="38" fill="#1d191b"/>
+<line x1="1" x2="1199" y1="39" y2="39" stroke="#ebe5e6" stroke-width="2"/>
+<g stroke="#ebe5e6" stroke-width="1.2"><line x1="39" x2="473.14" y1="17" y2="17"/><line x1="39" x2="473.14" y1="20" y2="20"/><line x1="39" x2="473.14" y1="23" y2="23"/><line x1="726.86" x2="1161" y1="17" y2="17"/><line x1="726.86" x2="1161" y1="20" y2="20"/><line x1="726.86" x2="1161" y1="23" y2="23"/></g>
+<rect x="15" y="13" width="14" height="14" fill="none" stroke="#ebe5e6" stroke-width="1.5"/>
+<path d="M19 17l6 6M25 17l-6 6" stroke="#ebe5e6" stroke-width="1.2"/>
+<rect x="1171" y="13" width="14" height="14" fill="none" stroke="#ebe5e6" stroke-width="1.5"/>
+<text x="600" y="26.12" text-anchor="middle" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="18" fill="#ebe5e6" letter-spacing="0.6">01 · BY THE NUMBERS</text>
+</g>
+<rect x="1" y="1" width="1198" height="38" fill="none" stroke="#ebe5e6" stroke-width="2"/></svg>

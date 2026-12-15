@@ -5,7 +5,6 @@
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { ACCENTS } from './lib/svg.mjs';
 import { hero } from './lib/hero.mjs';
 import { button, sectionHeader, projectCard, stats, stack, footer } from './lib/components.mjs';
 
@@ -49,59 +48,8 @@ async function github() {
 }
 const gh = await github();
 
-// ---------- logos for the stack ----------
-const SKILL_ICONS = {
-  'LangChain': { glyph: 'chain' },
-  'RAG Systems': { glyph: 'rag' },
-  'LLM Integration': { glyph: 'spark' },
-  'Core ML Fundamentals': { glyph: 'net' },
-  'React.js & Next.js': ['react', 'nextjs'],
-  'HTML5 & CSS3': ['html5', 'css3'],
-  'Tailwind CSS': ['tailwindcss'],
-  'Node.js & Express.js': ['nodejs', 'express'],
-  'Python': ['python'],
-  'JavaScript': ['javascript'],
-  'TypeScript': ['typescript'],
-  'Java': ['java'],
-  'C / C++': ['c', 'cplusplus'],
-  'MongoDB & Supabase': ['mongodb', 'supabase'],
-  'PostgreSQL': ['postgresql'],
-  'Prisma ORM': ['prisma'],
-  'Git': ['git'],
-};
-const INVERT = new Set(['nextjs', 'express', 'prisma', 'github']);
-
-function iconsFor(name) {
-  const m = SKILL_ICONS[name];
-  if (Array.isArray(m)) return { icons: m };
-  if (m?.glyph) return { icons: [], glyph: m.glyph };
-  const guess = name.toLowerCase().replace(/[^a-z0-9]/g, '');
-  return { icons: [guess], fallbackGlyph: true };
-}
-
-const categories = (data.skills || []).map((c) => ({
-  title: c.title,
-  items: (c.skills || []).map((s) => ({ name: s.name, ...iconsFor(s.name) })),
-}));
-
-const logos = {};
-await Promise.all(
-  [...new Set(categories.flatMap((c) => c.items.flatMap((i) => i.icons)))].map(async (key) => {
-    for (const variant of ['original', 'plain']) {
-      try {
-        const res = await fetch(`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${key}/${key}-${variant}.svg`, { signal: AbortSignal.timeout(15000) });
-        if (!res.ok) continue;
-        const svg = await res.text();
-        logos[key] = { data: `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`, invert: INVERT.has(key) };
-        return;
-      } catch { /* try next variant */ }
-    }
-  })
-);
-// A guessed icon that does not exist becomes a drawn glyph instead.
-for (const c of categories) for (const i of c.items) {
-  if (i.fallbackGlyph && !logos[i.icons[0]]) { i.icons = []; i.glyph = 'spark'; }
-}
+// ---------- stack (text only) ----------
+const categories = (data.skills || []).map((c) => ({ title: c.title, items: (c.skills || []).map((x) => x.name) }));
 
 // ---------- pick the featured projects ----------
 const byId = new Map(projects.map((p) => [p.id, p]));
@@ -125,24 +73,27 @@ await write('assets/hero.svg', hero({
   role: profile.role,
   education,
   status: profile.status || 'Open to opportunities',
-  phrases: config.typing,
   handle: config.username,
+  now: [
+    profile.status && { label: 'Looking for', value: profile.status.replace(/^open to\s*/i, '').replace(/^./, (c) => c.toUpperCase()) },
+    featured[0] && { label: 'Building', value: `${featured[0].name}${featured[0].demoUrl ? ' (live)' : ''}` },
+    config.focus && { label: 'Focus', value: config.focus },
+  ].filter(Boolean),
 }));
 
-const [cyan, violet, pink, amber] = ACCENTS;
 const buttons = [
-  ['btn-resume', 'Résumé', 'resume', cyan, 'lg'],
-  ['btn-portfolio', 'Portfolio', 'globe', violet, 'lg'],
-  ['btn-linkedin', 'LinkedIn', 'linkedin', cyan, 'lg'],
-  ['btn-email', 'Email me', 'mail', pink, 'lg'],
-  ['btn-leetcode', 'LeetCode', 'code', amber, 'sm'],
-  ['btn-x', 'X / Twitter', 'x', violet, 'sm'],
-  ['btn-instagram', 'Instagram', 'instagram', pink, 'sm'],
+  ['btn-resume', 'Resume', true, 'lg'],
+  ['btn-portfolio', 'Portfolio', false, 'lg'],
+  ['btn-linkedin', 'LinkedIn', false, 'lg'],
+  ['btn-email', 'Email', false, 'lg'],
+  ['btn-leetcode', 'LeetCode', false, 'sm'],
+  ['btn-x', 'X / Twitter', false, 'sm'],
+  ['btn-instagram', 'Instagram', false, 'sm'],
 ];
-for (const [file, label, icon, accent, size] of buttons) await write(`assets/${file}.svg`, button({ label, icon, accent, size }));
+for (const [file, label, primary, size] of buttons) await write(`assets/${file}.svg`, button({ label, primary, size }));
 
-const headers = [['h-numbers', 1, 'By the numbers', cyan], ['h-work', 2, 'Featured work', violet], ['h-stack', 3, 'Tech stack', pink], ['h-universe', 4, 'Contribution universe', amber], ['h-more', 5, 'Dig deeper', cyan]];
-for (const [file, n, title, accent] of headers) await write(`assets/${file}.svg`, sectionHeader(n, title, accent));
+const headers = [['h-numbers', 1, 'By the numbers'], ['h-work', 2, 'Featured work'], ['h-stack', 3, 'Tech stack'], ['h-universe', 4, 'Contributions'], ['h-more', 5, 'More']];
+for (const [file, n, title] of headers) await write(`assets/${file}.svg`, sectionHeader(n, title));
 
 const gpa = String(profile.gpa || '').match(/[\d.]+/)?.[0];
 const statItems = [
@@ -156,13 +107,13 @@ const statItems = [
 ].filter(Boolean);
 await write('assets/stats.svg', stats(statItems));
 
-for (const [i, p] of featured.entries()) await write(`assets/projects/${p.id}.svg`, projectCard(p, i));
-await write('assets/stack.svg', stack(categories, logos));
+for (const p of featured) await write(`assets/projects/${p.id}.svg`, projectCard(p));
+await write('assets/stack.svg', stack(categories));
 
 const today = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
 await write('assets/footer.svg', footer({
-  line: "Thanks for stopping by — let's build something people use.",
-  sub: `auto-synced from ${site.replace(/^https?:\/\//, '')} · ${today}`,
+  line: 'Thanks for visiting.',
+  sub: `synced from ${site.replace(/^https?:\/\//, '')} · ${today}`,
 }));
 
 // ---------- README ----------
@@ -172,7 +123,7 @@ const htmlEsc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;
 function featuredCell(p) {
   const href = p.demoUrl || p.githubUrl || site;
   const links = [
-    p.demoUrl && `<a href="${p.demoUrl}"><b>Live demo ↗</b></a>`,
+    p.demoUrl && `<a href="${p.demoUrl}">Live demo</a>`,
     p.githubUrl && `<a href="${p.githubUrl}">Source</a>`,
   ].filter(Boolean).join(' &nbsp;·&nbsp; ');
   const ev = p.evidence || {};
@@ -192,7 +143,7 @@ const rowsOf = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_,
 const featuredHtml = `<table>\n${rowsOf(featured, 2).map((r) => `<tr>\n${r.map(featuredCell).join('\n')}\n</tr>`).join('\n')}\n</table>`;
 
 const moreProjects = `<details>
-<summary><b>🚀 More projects (${others.length})</b> — every one has a demo or source you can open</summary>
+<summary><b>More projects (${others.length})</b></summary>
 <br/>
 
 | Project | What it does | Built with | Links |
@@ -204,7 +155,7 @@ ${others.map((p) => `| **${mdEsc(p.name)}** | ${mdEsc(p.tagline)} | ${mdEsc((p.t
 const certs = data.certifications || [];
 const featuredCerts = certs.filter((c) => c.featured);
 const certifications = `<details>
-<summary><b>🏅 Certifications (${certs.length})</b></summary>
+<summary><b>Certifications (${certs.length})</b></summary>
 <br/>
 
 ${featuredCerts.map((c) => `- **[${mdEsc(c.name)}](${c.credentialUrl})** — ${mdEsc(c.issuer)}, ${c.year}`).join('\n')}
@@ -217,7 +168,7 @@ ${certs.filter((c) => !c.featured).map((c) => `- [${mdEsc(c.name)}](${c.credenti
 </details>`;
 
 const journey = `<details>
-<summary><b>🧭 Journey</b></summary>
+<summary><b>Education &amp; experience</b></summary>
 <br/>
 
 ${(data.timeline || []).map((t) => `- **${mdEsc(t.role)}** · ${mdEsc(t.company)} · _${mdEsc(t.period)}_  \n  ${mdEsc(t.desc)}${(t.achievements || []).filter((a) => !/see below/i.test(a)).map((a) => `\n  - ${mdEsc(a)}`).join('')}`).join('\n')}
@@ -238,7 +189,7 @@ const vars = {
   HERO_ALT: htmlEsc(`${profile.name} — ${profile.role}. ${education}. ${profile.status || ''}`),
   TAGLINE: htmlEsc(profile.tagline || ''),
   STATS_ALT: htmlEsc(statItems.map((s) => `${s.value} ${s.label}`).join(' · ')),
-  STACK_ALT: htmlEsc(categories.map((c) => `${c.title}: ${c.items.map((i) => i.name).join(', ')}`).join('. ')),
+  STACK_ALT: htmlEsc(categories.map((c) => `${c.title}: ${c.items.join(', ')}`).join('. ')),
   FOOTER_ALT: htmlEsc(`Auto-synced from ${site} on ${today}`),
   FEATURED: featuredHtml,
   MORE_PROJECTS: moreProjects,
@@ -250,4 +201,4 @@ const missing = [...readme.matchAll(/\{\{(\w+)\}\}/g)].map((m) => m[1]);
 if (missing.length) throw new Error(`Template placeholders without values: ${missing.join(', ')}`);
 await write('README.md', readme);
 
-console.log(`Built profile: ${featured.length} featured, ${others.length} more projects, ${certs.length} certs, contributions=${gh.contributions}, logos=${Object.keys(logos).length}`);
+console.log(`Built profile: ${featured.length} featured, ${others.length} more projects, ${certs.length} certs, contributions=${gh.contributions}`);
