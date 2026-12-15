@@ -3,10 +3,10 @@
 
 <a href="https://www.tanishqsinha.in"><img src="assets/hero.svg" width="100%" alt="Tanishq Kumar Sinha — AI &amp; Full-Stack Developer. B.Tech, Computer Science (AI &amp; ML) · VIT-AP University. Open to internships"/></a>
 
-<a href="https://www.tanishqsinha.in/tanishq_resume.pdf"><img src="assets/btn-resume.svg" height="52" alt="Resume (PDF)"/></a>&nbsp;
-<a href="https://www.tanishqsinha.in"><img src="assets/btn-portfolio.svg" height="52" alt="Visit portfolio"/></a>&nbsp;
-<a href="https://linkedin.com/in/tanishq-kumar-sinha"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:tks2005homes@gmail.com"><img src="assets/btn-email.svg" height="52" alt="Email"/></a>
+<a href="https://www.tanishqsinha.in/tanishq_resume.pdf"><img src="assets/btn-resume.svg" height="54" alt="Resume (PDF)"/></a>&nbsp;
+<a href="https://www.tanishqsinha.in"><img src="assets/btn-portfolio.svg" height="54" alt="Visit portfolio"/></a>&nbsp;
+<a href="https://linkedin.com/in/tanishq-kumar-sinha"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:tks2005homes@gmail.com"><img src="assets/btn-email.svg" height="54" alt="Email"/></a>
 
 <br/>
 
@@ -18,7 +18,7 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 
 <img src="assets/h-numbers.svg" width="100%" alt="01 — By the numbers"/>
 
-<img src="assets/stats.svg" width="100%" alt="8.6 CGPA · 13 Projects built · 11 Live demos · 741 Contributions · 12 mo · 30 Certifications"/>
+<img src="assets/stats.svg" width="100%" alt="8.6 CGPA · 13 Projects built · 11 Live demos · 742 Contributions · 12 mo · 30 Certifications"/>
 
 <img src="assets/h-work.svg" width="100%" alt="02 — Featured work"/>
 

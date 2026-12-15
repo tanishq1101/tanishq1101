@@ -1,20 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="318" viewBox="0 0 560 318" role="img" aria-label="Aletheia: Answers across papers with citations you can follow."><title>Aletheia: Answers across papers with citations you can follow.</title><rect x="7" y="7" width="551" height="309" fill="#ebe5e6"/>
-<rect x="1" y="1" width="551" height="309" fill="#241f22"/>
-<g>
-<rect x="1" y="1" width="551" height="32" fill="#1d191b"/>
-<line x1="1" x2="552" y1="33" y2="33" stroke="#ebe5e6" stroke-width="2"/>
-<g stroke="#ebe5e6" stroke-width="1.2"><line x1="39" x2="203.1" y1="14" y2="14"/><line x1="39" x2="203.1" y1="17" y2="17"/><line x1="39" x2="203.1" y1="20" y2="20"/><line x1="349.9" x2="514" y1="14" y2="14"/><line x1="349.9" x2="514" y1="17" y2="17"/><line x1="349.9" x2="514" y1="20" y2="20"/></g>
-<rect x="15" y="10" width="14" height="14" fill="none" stroke="#ebe5e6" stroke-width="1.5"/>
-<path d="M19 14l6 6M25 14l-6 6" stroke="#ebe5e6" stroke-width="1.2"/>
-<rect x="524" y="10" width="14" height="14" fill="none" stroke="#ebe5e6" stroke-width="1.5"/>
-<text x="276.5" y="22.1" text-anchor="middle" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="15" fill="#ebe5e6" letter-spacing="0.6">ALETHEIA.APP</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="330" viewBox="0 0 560 330" role="img" aria-label="Aletheia: Answers across papers with citations you can follow."><title>Aletheia: Answers across papers with citations you can follow.</title>
+<defs>
+  <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#282326"/><stop offset="1" stop-color="#1d191b"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ebe5e6" stroke-opacity="0.035"/></pattern>
+  <clipPath id="fc"><rect x="10" y="10" width="520" height="284" rx="18"/></clipPath>
+</defs>
+<ellipse cx="276" cy="318" rx="230" ry="7" fill="#000" opacity="0.35"/>
+<rect x="20" y="20" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="19" y="19" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="18" y="18" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="17" y="17" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="16" y="16" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="15" y="15" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="14" y="14" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="13" y="13" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="12" y="12" width="520" height="284" rx="18" fill="#0c0a0b"/><rect x="11" y="11" width="520" height="284" rx="18" fill="#3a3337"/>
+<rect x="10" y="10" width="520" height="284" rx="18" fill="url(#face)"/>
+<g clip-path="url(#fc)">
+  <rect x="10" y="10" width="520" height="284" fill="url(#grid)"/>
+  <text x="506" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="92" font-weight="800" fill="#3a3337">02</text>
 </g>
-<rect x="1" y="1" width="551" height="309" fill="none" stroke="#ebe5e6" stroke-width="2"/>
-<text x="31" y="69" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="13" fill="#a8a0a3" letter-spacing="1.6">AI · ONGOING</text>
-<text x="29" y="111" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="34" font-weight="700" fill="#ebe5e6">Aletheia</text>
-<text x="31" y="145" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="18" fill="#a8a0a3">Answers across papers with citations you can follow.</text>
-<line x1="31" x2="522" y1="224" y2="224" stroke="#7d7478" stroke-width="1"/>
-<text x="31" y="246" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="15" fill="#ebe5e6">Next.js  ·  FastAPI  ·  ONNX  ·  Clerk  ·  pgvector</text>
-<rect x="34" y="267" width="138.9" height="30" fill="#ebe5e6"/>
-<rect x="31" y="264" width="138.9" height="30" fill="#ebe5e6" stroke="#ebe5e6" stroke-width="2"/>
-<text x="100.45" y="284" text-anchor="middle" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="15" fill="#1d171a" letter-spacing="0.4">OPEN DEMO →</text></svg>
+<rect x="10" y="10" width="520" height="284" rx="18" fill="none" stroke="#4a4246" stroke-width="1.5"/>
+
+<rect x="34" y="32" width="36.4" height="24" rx="6" fill="#2b2629"/>
+<text x="45" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#a8a0a3" letter-spacing="0.6">AI</text>
+<rect x="78.4" y="32" width="58.8" height="24" rx="12" fill="none" stroke="#6f666a"/>
+<circle cx="91.4" cy="44" r="3.5" fill="#ebe5e6"/>
+<text x="100.4" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#ebe5e6">LIVE</text>
+
+<text x="34" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="31" font-weight="800" fill="#ebe5e6">Aletheia</text>
+<text x="34" y="137" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="17" fill="#a8a0a3">Answers across papers with citations you can</text><text x="34" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="17" fill="#a8a0a3">follow.</text>
+<rect x="34" y="212" width="70.23" height="26" rx="13" fill="#2b2629" stroke="#4a4246"/><text x="45" y="229.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13" fill="#ebe5e6">Next.js</text><rect x="112.23" y="212" width="70.23" height="26" rx="13" fill="#2b2629" stroke="#4a4246"/><text x="123.23" y="229.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13" fill="#ebe5e6">FastAPI</text><rect x="190.46" y="212" width="49.56" height="26" rx="13" fill="#2b2629" stroke="#4a4246"/><text x="201.46" y="229.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13" fill="#ebe5e6">ONNX</text><rect x="248.02" y="212" width="56.45" height="26" rx="13" fill="#2b2629" stroke="#4a4246"/><text x="259.02" y="229.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13" fill="#ebe5e6">Clerk</text><rect x="312.47" y="212" width="77.12" height="26" rx="13" fill="#2b2629" stroke="#4a4246"/><text x="323.47" y="229.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="13" fill="#ebe5e6">pgvector</text>
+<text x="34" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="700" fill="#ebe5e6">Open live demo  →</text></svg>

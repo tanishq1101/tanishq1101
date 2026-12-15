@@ -3,7 +3,11 @@
   "portfolio": "https://www.tanishqsinha.in",
   "dataUrl": "https://www.tanishqsinha.in/api/portfolio",
   "pinned": ["way2jee-1795631301193", "aletheia", "prahari", "expirex"],
-  "focus": "LLM apps · RAG · full-stack web",
+  "typing": [
+    "I build LLM apps people can actually use.",
+    "RAG · AI agents · full-stack web",
+    "Next.js · FastAPI · Python · TypeScript"
+  ],
   "contributionTheme": "profile-portfolio.svg",
   "extraLinks": {
     "leetcode": "https://leetcode.com/98piyspcdx",

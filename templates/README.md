@@ -3,10 +3,10 @@
 
 <a href="{{PORTFOLIO_URL}}"><img src="assets/hero.svg" width="100%" alt="{{HERO_ALT}}"/></a>
 
-<a href="{{RESUME_URL}}"><img src="assets/btn-resume.svg" height="52" alt="Resume (PDF)"/></a>&nbsp;
-<a href="{{PORTFOLIO_URL}}"><img src="assets/btn-portfolio.svg" height="52" alt="Visit portfolio"/></a>&nbsp;
-<a href="{{LINKEDIN_URL}}"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:{{EMAIL}}"><img src="assets/btn-email.svg" height="52" alt="Email"/></a>
+<a href="{{RESUME_URL}}"><img src="assets/btn-resume.svg" height="54" alt="Resume (PDF)"/></a>&nbsp;
+<a href="{{PORTFOLIO_URL}}"><img src="assets/btn-portfolio.svg" height="54" alt="Visit portfolio"/></a>&nbsp;
+<a href="{{LINKEDIN_URL}}"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:{{EMAIL}}"><img src="assets/btn-email.svg" height="54" alt="Email"/></a>
 
 <br/>
 

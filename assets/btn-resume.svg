@@ -1,3 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="51" viewBox="0 0 128 51" role="img" aria-label="Resume"><title>Resume</title><rect x="4" y="4" width="123" height="46" fill="#ebe5e6"/>
-<rect x="1" y="1" width="123" height="46" fill="#ebe5e6" stroke="#ebe5e6" stroke-width="2"/>
-<text x="62.5" y="30.46" text-anchor="middle" font-family="'Times New Roman', Times, Tinos, 'Liberation Serif', serif" font-size="19" fill="#1d171a" letter-spacing="0.4">RESUME</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="133" height="55" viewBox="0 0 133 55" role="img" aria-label="Résumé"><title>Résumé</title>
+<rect x="1" y="6" width="131" height="46" rx="23" fill="#0c0a0b"/>
+<rect x="1" y="1" width="131" height="46" rx="23" fill="#241f22" stroke="#4a4246" stroke-width="1.4"/>
+<g transform="translate(20 13.2) scale(0.9)" stroke="#a8a0a3" fill="#a8a0a3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5l4.5 4.5v14.5H6z" fill="none"/><path d="M14.5 2.5V7H19M9 12h7M9 15.5h7M9 19h4" fill="none"/></g>
+<text x="52" y="30.12" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="17" font-weight="600" fill="#ebe5e6">Résumé</text></svg>
