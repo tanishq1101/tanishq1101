@@ -18,7 +18,7 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 
 <img src="assets/h-numbers.svg" width="100%" alt="01 — By the numbers"/>
 
-<img src="assets/stats.svg" width="100%" alt="8.6 CGPA · 13 Projects built · 11 Live demos · 739 Contributions · 12 mo · 30 Certifications"/>
+<img src="assets/stats.svg" width="100%" alt="8.6 CGPA · 13 Projects built · 11 Live demos · 740 Contributions · 12 mo · 30 Certifications"/>
 
 <img src="assets/h-work.svg" width="100%" alt="02 — Featured work"/>
 
