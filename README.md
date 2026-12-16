@@ -145,6 +145,6 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 <a href="https://twitter.com/tanishq_sinha"><img src="assets/btn-x.svg" height="44" alt="X / Twitter"/></a>&nbsp;
 <a href="https://instagram.com/tanishq_2202"><img src="assets/btn-instagram.svg" height="44" alt="Instagram"/></a>
 
-<a href="https://www.tanishqsinha.in"><img src="assets/footer.svg" width="100%" alt="Auto-synced from https://www.tanishqsinha.in on 15 Dec 2026"/></a>
+<a href="https://www.tanishqsinha.in"><img src="assets/footer.svg" width="100%" alt="Auto-synced from https://www.tanishqsinha.in on 16 Dec 2026"/></a>
 
 </div>
