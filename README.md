@@ -1,6 +1,6 @@
-<a href="https://commons.wikimedia.org/wiki/File:Lines_of_code_(Unsplash).jpg"><img align="right" width="152" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lines_of_code_%28Unsplash%29.jpg/330px-Lines_of_code_%28Unsplash%29.jpg" alt="Close-up of code on a laptop screen, photographed by Artem Sapegin"></a>
-
 # Tanishq Sinha
+
+<a href="https://commons.wikimedia.org/wiki/File:Lines_of_code_(Unsplash).jpg"><img align="right" width="152" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lines_of_code_%28Unsplash%29.jpg/330px-Lines_of_code_%28Unsplash%29.jpg" alt="Close-up of code on a laptop screen, photographed by Artem Sapegin"></a>
 
 Computer Science (AI & ML) student at VIT-AP University.
 
