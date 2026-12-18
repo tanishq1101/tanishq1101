@@ -1,4 +1,4 @@
-<a href="https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"><img align="right" width="112" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/250px-The_Blue_Marble%2C_AS17-148-22727.jpg" alt="Earth photographed by the Apollo 17 crew"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Lines_of_code_(Unsplash).jpg"><img align="right" width="128" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lines_of_code_%28Unsplash%29.jpg/330px-Lines_of_code_%28Unsplash%29.jpg" alt="Close-up of code on a laptop screen, photographed by Artem Sapegin"></a>
 
 # Tanishq Sinha
 
