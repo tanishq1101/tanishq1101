@@ -18,7 +18,7 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 
 <img src="assets/h-numbers.svg" width="100%" alt="01 — By the numbers"/>
 
-<img src="assets/stats.svg" width="100%" alt="8.6 CGPA · 13 Projects built · 11 Live demos · 743 Contributions · 12 mo · 30 Certifications"/>
+<img src="assets/stats.svg" width="100%" alt="8.6 CGPA · 13 Projects built · 11 Live demos · 745 Contributions · 12 mo · 30 Certifications"/>
 
 <img src="assets/h-work.svg" width="100%" alt="02 — Featured work"/>
 
@@ -145,6 +145,6 @@ CSE (AI &amp; ML) student at VIT-AP University. Most of what I build has a langu
 <a href="https://twitter.com/tanishq_sinha"><img src="assets/btn-x.svg" height="44" alt="X / Twitter"/></a>&nbsp;
 <a href="https://instagram.com/tanishq_2202"><img src="assets/btn-instagram.svg" height="44" alt="Instagram"/></a>
 
-<a href="https://www.tanishqsinha.in"><img src="assets/footer.svg" width="100%" alt="Auto-synced from https://www.tanishqsinha.in on 17 Dec 2026"/></a>
+<a href="https://www.tanishqsinha.in"><img src="assets/footer.svg" width="100%" alt="Auto-synced from https://www.tanishqsinha.in on 18 Dec 2026"/></a>
 
 </div>
